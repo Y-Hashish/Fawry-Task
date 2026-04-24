@@ -1,0 +1,237 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Hashish\\Desktop\\FawryTask\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{125F35E3-B9CC-4D6F-9200-C268B132D2BD}|FawryTask\\FawryTask.csproj|c:\\users\\hashish\\desktop\\fawrytask\\fawrytask\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{125F35E3-B9CC-4D6F-9200-C268B132D2BD}|FawryTask\\FawryTask.csproj|solutionrelative:fawrytask\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\fawry task\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{125F35E3-B9CC-4D6F-9200-C268B132D2BD}|FawryTask\\FawryTask.csproj|c:\\users\\hashish\\desktop\\fawrytask\\fawrytask\\factory\\carfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{125F35E3-B9CC-4D6F-9200-C268B132D2BD}|FawryTask\\FawryTask.csproj|solutionrelative:fawrytask\\factory\\carfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{125F35E3-B9CC-4D6F-9200-C268B132D2BD}|FawryTask\\FawryTask.csproj|c:\\users\\hashish\\desktop\\fawrytask\\fawrytask\\engines\\electricengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{125F35E3-B9CC-4D6F-9200-C268B132D2BD}|FawryTask\\FawryTask.csproj|solutionrelative:fawrytask\\engines\\electricengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{125F35E3-B9CC-4D6F-9200-C268B132D2BD}|FawryTask\\FawryTask.csproj|c:\\users\\hashish\\desktop\\fawrytask\\fawrytask\\enums\\enginetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{125F35E3-B9CC-4D6F-9200-C268B132D2BD}|FawryTask\\FawryTask.csproj|solutionrelative:fawrytask\\enums\\enginetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{125F35E3-B9CC-4D6F-9200-C268B132D2BD}|FawryTask\\FawryTask.csproj|c:\\users\\hashish\\desktop\\fawrytask\\fawrytask\\engines\\iengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{125F35E3-B9CC-4D6F-9200-C268B132D2BD}|FawryTask\\FawryTask.csproj|solutionrelative:fawrytask\\engines\\iengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{125F35E3-B9CC-4D6F-9200-C268B132D2BD}|FawryTask\\FawryTask.csproj|c:\\users\\hashish\\desktop\\fawrytask\\fawrytask\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{125F35E3-B9CC-4D6F-9200-C268B132D2BD}|FawryTask\\FawryTask.csproj|solutionrelative:fawrytask\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{125F35E3-B9CC-4D6F-9200-C268B132D2BD}|FawryTask\\FawryTask.csproj|c:\\users\\hashish\\desktop\\fawrytask\\fawrytask\\engines\\hybridengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{125F35E3-B9CC-4D6F-9200-C268B132D2BD}|FawryTask\\FawryTask.csproj|solutionrelative:fawrytask\\engines\\hybridengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{125F35E3-B9CC-4D6F-9200-C268B132D2BD}|FawryTask\\FawryTask.csproj|c:\\users\\hashish\\desktop\\fawrytask\\fawrytask\\engines\\gasengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{125F35E3-B9CC-4D6F-9200-C268B132D2BD}|FawryTask\\FawryTask.csproj|solutionrelative:fawrytask\\engines\\gasengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\fawry task\\HybridEngine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\fawry task\\GasEngine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\fawry task\\ElectricEngine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EngineType.cs",
+              "DocumentMoniker": "C:\\Users\\Hashish\\Desktop\\FawryTask\\FawryTask\\Enums\\EngineType.cs",
+              "RelativeDocumentMoniker": "FawryTask\\Enums\\EngineType.cs",
+              "ToolTip": "C:\\Users\\Hashish\\Desktop\\FawryTask\\FawryTask\\Enums\\EngineType.cs",
+              "RelativeToolTip": "FawryTask\\Enums\\EngineType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T02:37:02.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CarFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Hashish\\Desktop\\FawryTask\\FawryTask\\Factory\\CarFactory.cs",
+              "RelativeDocumentMoniker": "FawryTask\\Factory\\CarFactory.cs",
+              "ToolTip": "C:\\Users\\Hashish\\Desktop\\FawryTask\\FawryTask\\Factory\\CarFactory.cs*",
+              "RelativeToolTip": "FawryTask\\Factory\\CarFactory.cs*",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T02:30:36.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Car.cs",
+              "DocumentMoniker": "C:\\Users\\Hashish\\Desktop\\FawryTask\\FawryTask\\Models\\Car.cs",
+              "RelativeDocumentMoniker": "FawryTask\\Models\\Car.cs",
+              "ToolTip": "C:\\Users\\Hashish\\Desktop\\FawryTask\\FawryTask\\Models\\Car.cs",
+              "RelativeToolTip": "FawryTask\\Models\\Car.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T02:07:17.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HybridEngine.cs",
+              "DocumentMoniker": "C:\\Users\\Hashish\\Desktop\\FawryTask\\FawryTask\\Engines\\HybridEngine.cs",
+              "RelativeDocumentMoniker": "FawryTask\\Engines\\HybridEngine.cs",
+              "ToolTip": "C:\\Users\\Hashish\\Desktop\\FawryTask\\FawryTask\\Engines\\HybridEngine.cs*",
+              "RelativeToolTip": "FawryTask\\Engines\\HybridEngine.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T01:50:35.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GasEngine.cs",
+              "DocumentMoniker": "C:\\Users\\Hashish\\Desktop\\FawryTask\\FawryTask\\Engines\\GasEngine.cs",
+              "RelativeDocumentMoniker": "FawryTask\\Engines\\GasEngine.cs",
+              "ToolTip": "C:\\Users\\Hashish\\Desktop\\FawryTask\\FawryTask\\Engines\\GasEngine.cs*",
+              "RelativeToolTip": "FawryTask\\Engines\\GasEngine.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T01:50:07.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ElectricEngine.cs",
+              "DocumentMoniker": "C:\\Users\\Hashish\\Desktop\\FawryTask\\FawryTask\\Engines\\ElectricEngine.cs",
+              "RelativeDocumentMoniker": "FawryTask\\Engines\\ElectricEngine.cs",
+              "ToolTip": "C:\\Users\\Hashish\\Desktop\\FawryTask\\FawryTask\\Engines\\ElectricEngine.cs",
+              "RelativeToolTip": "FawryTask\\Engines\\ElectricEngine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T01:45:00.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IEngine.cs",
+              "DocumentMoniker": "C:\\Users\\Hashish\\Desktop\\FawryTask\\FawryTask\\Engines\\IEngine.cs",
+              "RelativeDocumentMoniker": "FawryTask\\Engines\\IEngine.cs",
+              "ToolTip": "C:\\Users\\Hashish\\Desktop\\FawryTask\\FawryTask\\Engines\\IEngine.cs",
+              "RelativeToolTip": "FawryTask\\Engines\\IEngine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T01:44:28.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Hashish\\Desktop\\FawryTask\\FawryTask\\Program.cs",
+              "RelativeDocumentMoniker": "FawryTask\\Program.cs",
+              "ToolTip": "C:\\Users\\Hashish\\Desktop\\FawryTask\\FawryTask\\Program.cs",
+              "RelativeToolTip": "FawryTask\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAwA4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T00:36:29.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HybridEngine.cs",
+              "DocumentMoniker": "F:\\fawry task\\HybridEngine.cs",
+              "ToolTip": "F:\\fawry task\\HybridEngine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T01:39:44.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GasEngine.cs",
+              "DocumentMoniker": "F:\\fawry task\\GasEngine.cs",
+              "ToolTip": "F:\\fawry task\\GasEngine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T01:39:44.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ElectricEngine.cs",
+              "DocumentMoniker": "F:\\fawry task\\ElectricEngine.cs",
+              "ToolTip": "F:\\fawry task\\ElectricEngine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T01:39:44.737Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "FloatingWindowState": {
+        "Id": "08d149fd-433a-4808-a835-bc5000f94df1",
+        "Display": 1,
+        "X": 139,
+        "Y": 346,
+        "Width": 1191,
+        "Height": 647,
+        "WindowState": 2
+      },
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\fawry task\\Program.cs",
+              "ToolTip": "F:\\fawry task\\Program.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAAAI8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T02:29:36.199Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

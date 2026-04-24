@@ -1,0 +1,14 @@
+C:\Users\Hashish\Desktop\FawryTask\FawryTask\bin\Debug\net10.0\FawryTask.exe
+C:\Users\Hashish\Desktop\FawryTask\FawryTask\bin\Debug\net10.0\FawryTask.deps.json
+C:\Users\Hashish\Desktop\FawryTask\FawryTask\bin\Debug\net10.0\FawryTask.runtimeconfig.json
+C:\Users\Hashish\Desktop\FawryTask\FawryTask\bin\Debug\net10.0\FawryTask.dll
+C:\Users\Hashish\Desktop\FawryTask\FawryTask\bin\Debug\net10.0\FawryTask.pdb
+C:\Users\Hashish\Desktop\FawryTask\FawryTask\obj\Debug\net10.0\FawryTask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hashish\Desktop\FawryTask\FawryTask\obj\Debug\net10.0\FawryTask.AssemblyInfoInputs.cache
+C:\Users\Hashish\Desktop\FawryTask\FawryTask\obj\Debug\net10.0\FawryTask.AssemblyInfo.cs
+C:\Users\Hashish\Desktop\FawryTask\FawryTask\obj\Debug\net10.0\FawryTask.csproj.CoreCompileInputs.cache
+C:\Users\Hashish\Desktop\FawryTask\FawryTask\obj\Debug\net10.0\FawryTask.dll
+C:\Users\Hashish\Desktop\FawryTask\FawryTask\obj\Debug\net10.0\refint\FawryTask.dll
+C:\Users\Hashish\Desktop\FawryTask\FawryTask\obj\Debug\net10.0\FawryTask.pdb
+C:\Users\Hashish\Desktop\FawryTask\FawryTask\obj\Debug\net10.0\FawryTask.genruntimeconfig.cache
+C:\Users\Hashish\Desktop\FawryTask\FawryTask\obj\Debug\net10.0\ref\FawryTask.dll
